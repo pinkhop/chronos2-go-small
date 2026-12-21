@@ -31,7 +31,7 @@ Add the module; it brings the core library with it:
 $ go get github.com/pinkhop/chronos2-go-small
 ```
 
-Requires Go 1.27.4 or later.
+Requires Go 1.27.5 or later.
 
 
 ## Usage
